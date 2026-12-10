@@ -34,7 +34,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .nav a:hover{background:var(--plane)}
 @media(max-width:900px){.nav{position:static}}
 </style>
-<nav class="nav" aria-label="Secciones"><div class="scroll"><a href="#inicio">Inicio</a><a href="#quien">Quién soy</a><a href="#hago">Qué hago</a><a href="#perfil">Perfil</a><a href="#analisis">Fortalezas y áreas de mejora</a><a href="#situacional">Marco situacional</a><a href="#plan">Plan a seis meses</a><a href="#evaluacion">Evaluación</a><a href="#referencias">Referencias</a></div></nav>
+<nav class="nav" aria-label="Secciones"><div class="scroll"><a href="#inicio">Inicio</a><a href="#introduccion">Introducción</a><a href="#quien">Quién soy</a><a href="#hago">Qué hago</a><a href="#perfil">Perfil</a><a href="#analisis">Fortalezas y áreas de mejora</a><a href="#situacional">Marco situacional</a><a href="#plan">Plan a seis meses</a><a href="#evaluacion">Evaluación</a><a href="#reflexion">Reflexión final</a><a href="#referencias">Referencias</a></div></nav>
 
 <style>
 .hero{display:block;max-width:820px}
@@ -63,6 +63,11 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .facts span{font-size:14px;color:var(--mute)}
 @media(max-width:760px){.who{grid-template-columns:minmax(0,1fr)}}
 </style>
+<section id="introduccion" class="band alt"><div class="in">
+<h2>Introducción</h2>
+<p class="lede">Este trabajo constituye la Evidencia 1 de la asignatura Liderazgo y Recursos Humanos y tiene como objetivo elaborar un Plan de Mejora Individual a partir de un autoanálisis de mi perfil como posible líder de un equipo directivo. Para ello, contrasto los resultados de tres instrumentos de autoconocimiento, el cuestionario de roles de equipo de Belbin, el Lideragrama de García-Rincón y la evaluación de estilos de comunicación de Murphy, con mi experiencia como coordinador del Grupo de Aprendizaje Profesional de Lengua y Literatura del CEBAT. A partir de este contraste identifico mis fortalezas y áreas de mejora, analizo sus causas y defino acciones concretas para mantener las primeras y corregir las segundas. El resultado es un plan de seis meses, con objetivos a corto y medio plazo, y un sistema de evaluación que permite verificar su cumplimiento.</p>
+</div></section>
+
 <section id="quien" class="band"><div class="in">
 <h2>Quién soy</h2>
 <div class="who">
@@ -165,7 +170,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 <p class="lede">Este plan identifica mis fortalezas y áreas de mejora como posible líder de un equipo directivo y define un plan de acción de seis meses, de diciembre de 2026 a junio de 2027, que aplicaré en los grupos de trabajo del máster. Los resultados de los cuestionarios no se han asumido de forma literal: se han contrastado con mi práctica profesional y, donde no coinciden con mi autopercepción, se explica el motivo.</p>
 <div class="src">
 <div><b>Instrumentos de la asignatura</b><p>Cuestionario de roles de equipo de Belbin, Lideragrama de García-Rincón y evaluación de estilos de comunicación de Murphy.</p></div>
-<div><b>Experiencia como coordinador</b><p>Cuatro años al frente del departamento de Lengua y Literatura del Centro Educacional Bicentenario Altos de Tomé (Chile), con un equipo de ocho docentes.</p></div>
+<div><b>Experiencia como coordinador</b><p>Coordinación, desde 2023, del Grupo de Aprendizaje Profesional de Lengua y Literatura del Centro Educacional Bicentenario Altos de Tomé (Chile), con un equipo de ocho personas.</p></div>
 <div><b>Contenidos de la asignatura</b><p>En particular, el modelo de liderazgo situacional y los estilos de liderazgo trabajados en las sesiones.</p></div>
 </div>
 </div></section>
@@ -174,6 +179,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 20px}
 .tab{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-weight:500}
 .tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ins{padding:26px 0;border-top:1px solid var(--line)}.ins:first-child{border-top:0;padding-top:8px}.ins>h3{font-size:24px;margin:0 0 14px}
 .chart{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
 .bars .r{display:grid;grid-template-columns:170px minmax(0,1fr) 54px;gap:10px;align-items:center;margin:9px 0;font-size:15px}
 .bars .t{height:14px;background:var(--line);border-radius:7px;overflow:hidden}
@@ -188,16 +194,8 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 </style>
 <section id="perfil" class="band alt"><div class="in">
 <h2>Perfil: liderazgo de servicio con base ejecutora</h2>
-<p class="lede">En el plano de los valores priorizo a las personas y el sentido compartido del proyecto; en el plano de la acción me apoyo en la estructura, la planificación y el análisis. Selecciona un instrumento para ver sus resultados.</p>
-<div class="tabs" role="tablist" aria-label="Instrumentos">
-<button class="tab" role="tab" aria-selected="true" data-i="0">Belbin</button>
-<button class="tab" role="tab" aria-selected="false" data-i="1">Lideragrama</button>
-<button class="tab" role="tab" aria-selected="false" data-i="2">Estilos de comunicación</button>
-</div>
-<div class="chart">
-<div><div class="bars" id="bars"></div><p class="scale" id="scale"></p><div class="key"><span style="--c:var(--pru)">Resultado más alto</span><span style="--c:var(--car)">Resultado más bajo</span></div></div>
-<div class="read" id="read"></div>
-</div>
+<p class="lede">En el plano de los valores priorizo a las personas y el sentido compartido del proyecto; en el plano de la acción me apoyo en la estructura, la planificación y el análisis. A continuación se presentan los resultados de los tres instrumentos.</p>
+<div id="insAll"></div>
 </div></section>
 
 <style>
@@ -342,7 +340,16 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .refs a{color:var(--pru);overflow-wrap:anywhere}
 footer{font-size:14px;color:var(--mute);padding:28px max(5vw,16px);text-align:center;border-top:1px solid var(--line)}
 </style>
-<section id="referencias" class="band alt"><div class="in">
+<section id="reflexion" class="band alt"><div class="in">
+<h2>Reflexión final</h2>
+<div class="lede">
+<p>Este trabajo me ha permitido examinar con rigor mis fortalezas y, sobre todo, identificar las habilidades y competencias que debo desarrollar para ejercer un rol directivo. El contraste entre los instrumentos y mi práctica como coordinador evidenció que la capacidad de estructurar, planificar y fundamentar las decisiones es una base sólida, pero insuficiente si no se acompaña de una lectura atenta de las personas y de los grupos con los que se trabaja.</p>
+<p>La dirección de un centro educativo exige estar preparado para contextos muy diversos. No existe un estilo de liderazgo válido para todas las situaciones, por lo que el directivo debe ser capaz de leer las características del centro, la disposición de su equipo y el momento institucional, y ajustar su actuación según los principios del liderazgo situacional.</p>
+<p>Sin embargo, esta adaptación no es un fin en sí misma. Mi compromiso es que cada decisión situacional se oriente, en el mediano y largo plazo, hacia un liderazgo distribuido, democrático y pedagógico, en el que la responsabilidad se comparta, las decisiones se construyan con la comunidad educativa y el aprendizaje de los estudiantes sea el centro de la gestión.</p>
+</div>
+</div></section>
+
+<section id="referencias" class="band"><div class="in">
 <h2>Referencias</h2>
 <ul class="refs">
 <li>Belbin, R. M. (2010). <i>Team roles at work</i> (2nd ed.). Butterworth-Heinemann.</li>
@@ -369,15 +376,8 @@ const INS=[
 {name:"Estilos de comunicación",max:84,scale:"Estilos de comunicación de Murphy: máximo 84 puntos por estilo.",
  d:[["Normativo",53],["Analítico",53],["Funcional",42],["Intuitivo",35]],
  read:["<b>Normativo y Analítico (53)</b>: priorizo el orden, la acción, las reglas y la fundamentación de las ideas.","Funcional (42), centrado en las personas y las relaciones, queda por debajo de los dominantes y se vincula con D2.","Intuitivo (35), la visión global y los procesos, es el estilo menos utilizado."]}];
-function showIns(k){
- const x=INS[k];const mx=Math.max(...x.d.map(r=>r[1])),mn=Math.min(...x.d.map(r=>r[1]));
- $('bars').innerHTML=x.d.map(r=>'<div class="r'+(r[1]===mx?' hi':r[1]===mn?' lo':'')+'"><span>'+esc(r[0])+'</span><div class="t"><i style="width:0%" data-w="'+Math.round(r[1]/x.max*100)+'"></i></div><span>'+r[1]+'</span></div>').join('');
- requestAnimationFrame(()=>document.querySelectorAll('#bars i').forEach(i=>i.style.width=i.dataset.w+'%'));
- $('scale').textContent=x.scale;$('read').innerHTML='<h3>'+esc(x.name)+'</h3>'+x.read.map(p=>'<p>'+p+'</p>').join('');
- document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',+t.dataset.i===k));
-}
-document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>showIns(+t.dataset.i)));
-showIns(0);
+$('insAll').innerHTML=INS.map((x,k)=>{const mx=Math.max(...x.d.map(r=>r[1])),mn=Math.min(...x.d.map(r=>r[1]));
+ return '<div class="ins"><h3>'+esc(x.name)+'</h3><div class="chart"><div><div class="bars">'+x.d.map(r=>'<div class="r'+(r[1]===mx?' hi':r[1]===mn?' lo':'')+'"><span>'+esc(r[0])+'</span><div class="t"><i style="width:'+Math.round(r[1]/x.max*100)+'%"></i></div><span>'+r[1]+'</span></div>').join('')+'</div><p class="scale">'+esc(x.scale)+'</p><div class="key"><span style="--c:var(--pru)">Resultado más alto</span><span style="--c:var(--car)">Resultado más bajo</span></div></div><div class="read">'+x.read.map(p=>'<p>'+p+'</p>').join('')+'</div></div></div>';}).join('');
 
 const M=["Dic","Ene","Feb","Mar","Abr","May","Jun"];
 const MF=["diciembre","enero","febrero","marzo","abril","mayo","junio"];
