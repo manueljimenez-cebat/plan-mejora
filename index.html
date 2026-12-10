@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan de Mejora Individual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, académico, sereno
+   IDEA: lámina científica de un cuaderno de campo del liderazgo, con trazas entre hallazgos y acciones
+   PICTURE: trayectoria que une tres debilidades en un mismo horizonte; explorador de trazabilidad
+   COLOUR and TYPE: blanco, tinta #10131a, prusia #0b4f8a para fortalezas, carmín #c1121f para áreas de mejora; Literata y Hanken Grotesk
+   LAYOUT: columna de lectura de 1100px, bandas a todo el ancho, navegación de secciones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--mute:light-dark(#555b66,#a3a9b4);--line:light-dark(#dde1e7,#2a303a);--plane:light-dark(#f4f6f9,#171b22);--pru:light-dark(#0b4f8a,#6fb0ef);--pruBg:light-dark(#e7f0f9,#12263b);--car:light-dark(#c1121f,#ff7a83);--carBg:light-dark(#fbe9ea,#3a161a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:12px}h3{font-size:21px;margin-bottom:6px}
+.in{max-width:1100px;margin:0 auto;padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.band{border-top:1px solid var(--line)}.alt{background:var(--plane)}
+.lede{color:var(--mute);max-width:68ch;margin:0 0 24px}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--pru);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:4px;max-width:1100px;margin:0 auto;padding:8px max(5vw,16px);overflow-x:auto}
+.nav a{flex:none;padding:8px 12px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+.nav a:hover{background:var(--plane)}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<nav class="nav" aria-label="Secciones"><div class="scroll"><a href="#inicio">Inicio</a><a href="#quien">Quién soy</a><a href="#hago">Qué hago</a><a href="#perfil">Perfil</a><a href="#analisis">Fortalezas y áreas de mejora</a><a href="#situacional">Marco situacional</a><a href="#plan">Plan a seis meses</a><a href="#evaluacion">Evaluación</a><a href="#referencias">Referencias</a></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kick{font-size:15px;color:var(--mute);margin:0 0 14px}
+.hero h1{font-size:clamp(36px,5.4vw,56px);line-height:1.04;margin-bottom:18px}
+.thesis{font-family:Literata,Georgia,serif;font-size:21px;line-height:1.4;margin:0 0 22px}
+.meta{font-size:15px;color:var(--mute);margin:0;border-left:2px solid var(--pru);padding-left:12px}
+.meta b{color:var(--ink);font-weight:600}
+.fig{position:relative;min-height:360px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}}
+</style>
+<header id="inicio" class="in hero">
+<div>
+<p class="kick">Evidencia 1 · Liderazgo y Recursos Humanos</p>
+<h1>Plan de Mejora Individual</h1>
+<p class="thesis">Del consenso que preparo yo al consenso construido con el grupo.</p>
+<p class="meta"><b>Manuel Jesús Jiménez Mardones</b><br>Máster en Dirección y Gestión de Centros Educativos<br>Universidad de Barcelona · Docente: Dra. Núria Serrat · Diciembre de 2026</p>
+</div>
+<div class="fig" id="heroFig" role="img" aria-label="Diagrama: las tres áreas de mejora convergen desde un consenso preparado individualmente hacia un consenso construido con el grupo, sostenidas por seis fortalezas"><svg id="heroSvg"></svg></div>
+</header>
+
+<style>
+.who{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.who p{margin:0 0 14px;max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.facts div{background:var(--plane);border-radius:10px;padding:16px}
+.facts b{display:block;font-family:Literata,Georgia,serif;font-size:30px;line-height:1.1;color:var(--pru)}
+.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.who{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="quien" class="band"><div class="in">
+<h2>Quién soy</h2>
+<div class="who">
+<div>
+<p>Soy Manuel Jesús Jiménez Mardones, profesor de Lengua y Literatura con trece años de experiencia docente, Licenciado en Educación por la Universidad de Concepción y Magíster en Lingüística Aplicada por la Universidad Católica de la Santísima Concepción.</p>
+<p>Me desempeño en el Centro Educacional Bicentenario Altos de Tomé (CEBAT), en la región del Biobío, Chile, donde coordino el Grupo de Aprendizaje Profesional de Lengua y Literatura. Actualmente resido en Barcelona, donde curso, con una Beca Chile, el Máster en Dirección y Gestión de Centros Educativos de la Universidad de Barcelona.</p>
+<p>Mi trabajo se mueve entre tres ámbitos que se alimentan mutuamente: la coordinación pedagógica, la innovación didáctica a través de proyectos de comunicación audiovisual y la investigación lingüística sobre lenguas originarias de Chile. Escribo, además, narrativa breve.</p>
+</div>
+<div class="facts">
+<div><b>13</b><span>años de experiencia docente</span></div>
+<div><b>2023</b><span>coordinando el GAP de Lengua y Literatura</span></div>
+<div><b>5</b><span>proyectos de comunicación audiovisual financiados (SEP y DaleProfe)</span></div>
+<div><b>3</b><span>artículos científicos y 4 proyectos FONDECYT</span></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.axes{display:grid;gap:28px}
+.ax{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding-top:22px;border-top:3px solid var(--ink)}
+.ax h3{margin-bottom:8px}
+.ax .k{font-size:14px;color:var(--mute);margin:0}
+.ax p{margin:0 0 12px;max-width:68ch}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 16px 22px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--pru)}
+.tl .y{font-weight:600;font-variant-numeric:tabular-nums;margin-right:6px}
+.tl .f{display:inline-block;font-size:12px;padding:1px 8px;border-radius:20px;background:var(--pruBg);color:var(--pru);margin-left:6px;vertical-align:2px}
+.tl small{display:block;color:var(--mute);font-size:15px;margin-top:2px}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:10px 0 10px 2em;text-indent:-2em;border-top:1px solid var(--line);font-size:16px}
+.pubs a{color:var(--pru)}
+.link{margin-top:14px;font-size:15px;color:var(--mute)}
+@media(max-width:760px){.ax{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="hago" class="band alt"><div class="in">
+<h2>Qué hago</h2>
+<div class="axes">
+<div class="ax">
+<div><h3>Coordinación del Grupo de Aprendizaje Profesional</h3><p class="k">Lengua y Literatura, desde 2023</p></div>
+<div>
+<p>Coordino el Grupo de Aprendizaje Profesional (GAP) de Lengua y Literatura, una instancia contemplada en el Proyecto Educativo Institucional del CEBAT. Su alcance supera el de un departamento disciplinar: reúne a los docentes del área y, cuando el trabajo lo requiere, a miembros del equipo de gestión y a coordinadores de otros grupos, como espacio de reflexión y mejora colectiva de la práctica pedagógica.</p>
+<p class="link">En este Plan: base de la fortaleza F5 y contexto en el que se origina el área de mejora D3.</p>
+</div>
+</div>
+<div class="ax">
+<div><h3>Innovación didáctica y comunicación audiovisual</h3><p class="k">Lectura, escritura y oralidad a través de la comunicación audiovisual</p></div>
+<div>
+<p>Desde 2023 desarrollo una línea continuada de proyectos que integra la lectura, la escritura y la oralidad con la comunicación audiovisual, de modo que los estudiantes interpreten, creen y comuniquen en los formatos propios de su entorno.</p>
+<ul class="tl">
+<li><span class="y">2023</span>ComunicaTIC: desarrollando habilidades audiovisuales y periodísticas<span class="f">SEP</span><small>Talleres de comunicación audiovisual y periodística para Enseñanza Media. Permitió equipar al establecimiento con herramientas de comunicación audiovisual.</small></li>
+<li><span class="y">2023</span>Te la cuento en corto<span class="f">DaleProfe</span><small>Los estudiantes de Primero a Cuarto Medio analizan obras literarias y las adaptan a cortometrajes, desde la planificación hasta la edición.</small></li>
+<li><span class="y">2024</span>Taller de Comunicación Audiovisual<span class="f">SEP</span><small>Treinta estudiantes producen contenidos para los canales del liceo, conducen un programa semanal en streaming con formato pódcast y realizan la cobertura de los actos institucionales.</small></li>
+<li><span class="y">2025</span>Te lo cuento en un reel<span class="f">DaleProfe</span><small>Producción de reels sobre necesidades reales de la comunidad escolar, como la convivencia o el reglamento interno, integrando investigación, escritura de guiones y expresión oral.</small></li>
+<li><span class="y">2026</span>¿Qué está pasando?<span class="f">SEP</span><small>Conversatorios en formato pódcast conducidos por estudiantes, con invitados de la comunidad, orientados a la formación ciudadana.</small></li>
+</ul>
+<p class="link">En este Plan: evidencia de las fortalezas F1 (ejecución) y F4 (generación de ideas e impulso a la acción).</p>
+</div>
+</div>
+<div class="ax">
+<div><h3>Investigación en lenguas originarias</h3><p class="k">Fonética y fonología del mapudungun, el chedungun y el rapa nui</p></div>
+<div>
+<p>Desde 2013 participo en proyectos de investigación financiados por el Fondo Nacional de Desarrollo Científico y Tecnológico (FONDECYT), centrados en la fonética y la fonología de lenguas originarias de Chile y en el contacto entre el mapudungun y el castellano.</p>
+<ul class="tl">
+<li><span class="y">2025-2028</span>FONDECYT Regular N° 1250684<small>Fonología de contacto en la región del Biobío: cambio fonético-fonológico inducido por contacto en el mapudungun hablado por jóvenes bilingües de comunidades pewenches del Alto Biobío. Integrante del equipo de investigación. Investigadora responsable: Dra. Marisol Henríquez.</small></li>
+<li><span class="y">2016-2018</span>FONDECYT de Iniciación N° 11160863<small>Descripción retórica y multimodal de los géneros discursivos médicos escritos en español. Personal técnico. Investigadora principal: Gina Burdiles Fernández.</small></li>
+<li><span class="y">2015-2017</span>FONDECYT de Iniciación N° 11150508<small>Contacto mapudungun-castellano: rasgos fonético-fonológicos del castellano presentes en el chedungun de escolares pewenches del Alto Biobío. Personal técnico. Investigadora responsable: Marisol Henríquez.</small></li>
+<li><span class="y">2013-2015</span>FONDECYT Regular N° 1131095<small>Adscripción dialectal y reanálisis de aspectos controversiales de la fonología segmental del chedungun hablado en el Alto Biobío. Personal técnico. Investigador responsable: Gastón Salamanca.</small></li>
+</ul>
+<p style="margin-top:18px"><b>Publicaciones</b></p>
+<ul class="pubs">
+<li>Jiménez, M. y Henríquez, M. (2022). Duración vocálica del vananga rapa nui hablado en Isla de Pascua: el caso de las vocales largas y breves. <i>Nueva Revista del Pacífico</i>, 76, 205-222. <a href="https://www.scielo.cl/scielo.php?script=sci_arttext&amp;pid=S0719-51762022000100205" target="_blank" rel="noopener">Leer artículo</a></li>
+<li>Painequeo, H., Salamanca, G. y Jiménez, M. (2018). Estatus fonológico de los fonos interdentales [n], [l] y [t] en el mapudungun hablado en el sector costa, Budi, Región de La Araucanía, Chile. <i>Alpha</i>, 46, 111-128. <a href="https://dialnet.unirioja.es/servlet/articulo?codigo=6532539" target="_blank" rel="noopener">Leer artículo</a></li>
+<li>Salamanca, G., Soto-Barba, J., Painequeo, H. y Jiménez, M. (2017). Reanálisis de aspectos controversiales de la fonología del chedungun hablado en Alto Biobío: el estatus fonético-fonológico de las interdentales. <i>Alpha</i>, 45, 273-289.</li>
+</ul>
+</div>
+</div>
+<div class="ax">
+<div><h3>Escritura literaria</h3><p class="k">Narrativa breve</p></div>
+<div>
+<p>Cultivo la escritura de microficción, una práctica que nutre mi trabajo como docente de Lengua y Literatura.</p>
+<ul class="tl">
+<li><span class="y">2023</span>Primer lugar en la XI versión del concurso regional Biobío en 100 Palabras<small>Con el cuento "Nostalgias".</small></li>
+<li><span class="y">2024</span>"La puerta"<small>Publicado en la antología de Biobío en 100 Palabras: los mejores 100 cuentos de la duodécima versión.</small></li>
+</ul>
+</div>
+</div>
+</div>
+</div></section>
+
+<style>
+.src{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.src div{border-top:3px solid var(--ink);padding-top:12px}
+.src b{display:block;font-family:Literata,Georgia,serif;font-size:19px;margin-bottom:4px}
+.src p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:760px){.src{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in">
+<h2>Un autoanálisis con tres fuentes</h2>
+<p class="lede">Este plan identifica mis fortalezas y áreas de mejora como posible líder de un equipo directivo y define un plan de acción de seis meses, de diciembre de 2026 a junio de 2027, que aplicaré en los grupos de trabajo del máster. Los resultados de los cuestionarios no se han asumido de forma literal: se han contrastado con mi práctica profesional y, donde no coinciden con mi autopercepción, se explica el motivo.</p>
+<div class="src">
+<div><b>Instrumentos de la asignatura</b><p>Cuestionario de roles de equipo de Belbin, Lideragrama de García-Rincón y evaluación de estilos de comunicación de Murphy.</p></div>
+<div><b>Experiencia como coordinador</b><p>Cuatro años al frente del departamento de Lengua y Literatura del Centro Educacional Bicentenario Altos de Tomé (Chile), con un equipo de ocho docentes.</p></div>
+<div><b>Contenidos de la asignatura</b><p>En particular, el modelo de liderazgo situacional y los estilos de liderazgo trabajados en las sesiones.</p></div>
+</div>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 20px}
+.tab{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-weight:500}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chart{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.bars .r{display:grid;grid-template-columns:170px minmax(0,1fr) 54px;gap:10px;align-items:center;margin:9px 0;font-size:15px}
+.bars .t{height:14px;background:var(--line);border-radius:7px;overflow:hidden}
+.bars .t i{display:block;height:100%;background:var(--ink);border-radius:7px;transition:width .5s}
+.bars .r.hi .t i{background:var(--pru)}.bars .r.lo .t i{background:var(--car)}
+.bars .r span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.read{border-left:2px solid var(--pru);padding-left:16px}
+.read p{margin:0 0 10px}.scale{font-size:14px;color:var(--mute)}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:10px}
+.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--c)}
+@media(max-width:760px){.chart{grid-template-columns:minmax(0,1fr)}.bars .r{grid-template-columns:120px minmax(0,1fr) 48px;font-size:14px}}
+</style>
+<section id="perfil" class="band alt"><div class="in">
+<h2>Perfil: liderazgo de servicio con base ejecutora</h2>
+<p class="lede">En el plano de los valores priorizo a las personas y el sentido compartido del proyecto; en el plano de la acción me apoyo en la estructura, la planificación y el análisis. Selecciona un instrumento para ver sus resultados.</p>
+<div class="tabs" role="tablist" aria-label="Instrumentos">
+<button class="tab" role="tab" aria-selected="true" data-i="0">Belbin</button>
+<button class="tab" role="tab" aria-selected="false" data-i="1">Lideragrama</button>
+<button class="tab" role="tab" aria-selected="false" data-i="2">Estilos de comunicación</button>
+</div>
+<div class="chart">
+<div><div class="bars" id="bars"></div><p class="scale" id="scale"></p><div class="key"><span style="--c:var(--pru)">Resultado más alto</span><span style="--c:var(--car)">Resultado más bajo</span></div></div>
+<div class="read" id="read"></div>
+</div>
+</div></section>
+
+<style>
+.traits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.traits div{padding:18px;border:1px solid var(--line);border-radius:10px}
+.traits b{display:block;font-family:Literata,Georgia,serif;font-size:18px;line-height:1.25;margin-bottom:6px}
+.traits p{margin:0;font-size:16px;color:var(--mute)}
+.note{margin-top:22px;padding:18px 20px;background:var(--pruBg);border-radius:10px;max-width:80ch}
+.note p{margin:0}
+@media(max-width:820px){.traits{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in">
+<h2>Lectura conjunta de los tres instrumentos</h2>
+<div class="traits">
+<div><b>Orientación a la ejecución y a la estructura</b><p>El rol Implementador y los estilos Normativo y Analítico coinciden en una forma de liderar que organiza, planifica y fundamenta las decisiones.</p></div>
+<div><b>Valores centrados en las personas y en el sentido</b><p>El Lideragrama sitúa en primer lugar el servicio a la comunidad educativa y la transmisión de una cultura compartida, con un perfil equilibrado: solo cuatro puntos separan el estilo más alto del más bajo.</p></div>
+<div><b>Menor presencia de la iniciativa innovadora individual y de lo relacional</b><p>Novedad, Intuitivo e Investigador de recursos obtienen las puntuaciones más bajas en sus instrumentos, y el estilo Funcional queda por debajo de los dominantes.</p></div>
+</div>
+<div class="note"><p><b>Contraste con mi autopercepción.</b> El último rasgo no coincide del todo con cómo me veo. Me considero abierto a buscar soluciones y a mirar críticamente la realidad para mejorarla. La diferencia se explica porque los instrumentos miden la innovación como iniciativa individual, mientras que yo concibo la mejora como una construcción colectiva, fruto del diálogo entre los miembros del centro o del equipo directivo.</p></div>
+</div></section>
+
+<style>
+.ex{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.grp h3{font-size:17px;font-family:"Hanken Grotesk",sans-serif;font-weight:600;margin:0 0 8px}
+.chips{display:grid;gap:6px;margin-bottom:22px}
+.chip{display:flex;gap:10px;align-items:baseline;text-align:left;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:15px;line-height:1.35}
+.chip b{flex:none;font-variant-numeric:tabular-nums}
+.chip.f b{color:var(--pru)}.chip.d b{color:var(--car)}
+.chip[aria-pressed=true].f{background:var(--pruBg);border-color:var(--pru)}
+.chip[aria-pressed=true].d{background:var(--carBg);border-color:var(--car)}
+.panel{border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,30px);position:sticky;top:80px}
+.panel .code{font-family:Literata,Georgia,serif;font-size:44px;line-height:1;margin:0 0 6px}
+.panel.f .code{color:var(--pru)}.panel.d .code{color:var(--car)}
+.panel h4{font-size:14px;font-weight:600;color:var(--mute);margin:20px 0 6px}
+.panel p{margin:0 0 8px}
+.acts{list-style:none;margin:0;padding:0}
+.acts li{padding:10px 0;border-top:1px solid var(--line)}
+.acts li b{margin-right:8px}
+.when{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.why{margin-top:20px;font-size:15px;color:var(--mute)}
+@media(max-width:860px){.ex{grid-template-columns:minmax(0,1fr)}.panel{position:static}}
+</style>
+<section id="analisis" class="band alt"><div class="in">
+<h2>Fortalezas, áreas de mejora y su trazabilidad</h2>
+<p class="lede">Seis fortalezas y tres debilidades. Las tres debilidades apuntan en una misma dirección. Selecciona cualquier elemento para ver su evidencia o sus causas, las acciones que le corresponden y cuándo se aplican en el plan.</p>
+<div class="ex">
+<div>
+<div class="grp"><h3>Fortalezas</h3><div class="chips" id="chipsF"></div></div>
+<div class="grp"><h3>Debilidades</h3><div class="chips" id="chipsD"></div></div>
+</div>
+<div class="panel" id="panel" aria-live="polite"></div>
+</div>
+<p class="why">El rol Finalizador también obtiene una puntuación baja (5). Siguiendo la lógica de Belbin, no lo considero una debilidad que deba corregir, sino un rol que conviene cubrir con otros miembros del equipo.</p>
+</div></section>
+
+<style>
+.sit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;aspect-ratio:1/1;max-width:440px;width:100%}
+.q{border:1px solid var(--line);border-radius:10px;padding:14px;text-align:left;background:var(--bg);display:flex;flex-direction:column;justify-content:space-between}
+.q b{font-family:Literata,Georgia,serif;font-size:21px}
+.q span{font-size:13px;color:var(--mute)}
+.q[aria-pressed=true]{border:2px solid var(--ink);background:var(--plane)}
+.q.mine{box-shadow:inset 0 0 0 2px var(--car)}
+.axis{font-size:13px;color:var(--mute);margin:8px 0 0}
+.sitTxt h3{margin-bottom:8px}.sitTxt p{margin:0 0 10px}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:20px;background:var(--carBg);color:var(--car);margin-bottom:10px}
+@media(max-width:760px){.sit{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="situacional" class="band"><div class="in">
+<h2>Marco situacional: elegir el estilo, no repetirlo</h2>
+<p class="lede">El modelo de Hersey y Blanchard propone adaptar el estilo de dirección a la disposición del equipo. Mi área de mejora D1 surge de usar casi siempre el mismo estilo, persuadir, ante la resistencia al cambio. Selecciona un estilo.</p>
+<div class="sit">
+<div>
+<div class="quad" id="quad"></div>
+<p class="axis">Arriba, más conducta de relación. A la derecha, menos conducta de tarea.</p>
+</div>
+<div class="sitTxt" id="sitTxt" aria-live="polite"></div>
+</div>
+</div></section>
+
+<style>
+.months{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:6px 0 8px}
+.mo{min-height:48px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-weight:500;font-size:15px;position:relative}
+.mo[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.phase{display:grid;grid-template-columns:3fr 4fr;gap:6px;font-size:13px;color:var(--mute);margin-bottom:22px}
+.phase span{border-top:3px solid var(--pru);padding-top:4px}.phase span+span{border-color:var(--car)}
+.gantt{display:grid;gap:6px}
+.gr{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,3fr);gap:14px;align-items:center;padding:8px 0;border-top:1px solid var(--line);transition:opacity .2s}
+.gr.off{opacity:.32}
+.gr .txt{font-size:15px;line-height:1.4}.gr .txt b{margin-right:6px}
+.gr .txt small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.track{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));height:16px;background:var(--plane);border-radius:8px;position:relative}
+.track i{border-radius:8px;background:var(--pru)}.track i.d{background:var(--car)}
+.count{font-size:15px;margin:0 0 12px}
+@media(max-width:700px){.gr{grid-template-columns:minmax(0,1fr)}.months{gap:4px}.mo{font-size:13px}}
+</style>
+<section id="plan" class="band alt"><div class="in">
+<h2>Plan de acción a seis meses</h2>
+<p class="lede">Se aplica entre diciembre de 2026 y junio de 2027 en los grupos de trabajo del máster, el contexto en el que puedo poner a prueba los cambios y evaluarlos. El corto plazo se centra en la formación y los primeros ensayos; el medio plazo, en la aplicación sistemática y la evaluación. Selecciona un mes para ver qué acciones están activas.</p>
+<div class="months" id="months"></div>
+<div class="phase"><span>Corto plazo: diciembre a febrero</span><span>Medio plazo: marzo a junio</span></div>
+<p class="count" id="count"></p>
+<div class="gantt" id="gantt"></div>
+</div></section>
+
+<style>
+.ev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:e}
+.ev div{border-top:3px solid var(--ink);padding-top:12px}
+.ev b{display:block;font-family:Literata,Georgia,serif;font-size:19px;margin-bottom:4px}
+.ev b::before{counter-increment:e;content:counter(e) ". "}
+.ev p{margin:0;font-size:16px;color:var(--mute)}
+.exp{margin-top:34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.exp .r{display:grid;grid-template-columns:150px minmax(0,1fr) 70px;gap:10px;align-items:center;margin:12px 0;font-size:15px}
+.exp .t{height:14px;background:var(--line);border-radius:7px;position:relative}
+.exp .t i{position:absolute;left:0;top:0;bottom:0;background:var(--car);border-radius:7px}
+.exp .t em{position:absolute;top:-3px;bottom:-3px;border-left:2px dashed var(--pru)}
+.exp .r span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.coh{margin-top:34px;font-family:Literata,Georgia,serif;font-size:19px;line-height:1.55;max-width:78ch}
+@media(max-width:820px){.ev,.exp{grid-template-columns:minmax(0,1fr)}.exp .r{grid-template-columns:110px minmax(0,1fr) 62px}}
+</style>
+<section id="evaluacion" class="band"><div class="in">
+<h2>Evaluación y seguimiento</h2>
+<p class="lede">Tres mecanismos que combinan la autoevaluación con la mirada de los demás, coherentes con una concepción dialógica del liderazgo.</p>
+<div class="ev">
+<div><b>Registro mensual de autoevaluación</b><p>Al final de cada mes revisaré los indicadores de logro y anotaré qué acciones he aplicado, qué ha funcionado y qué debo ajustar.</p></div>
+<div><b>Valoración de los compañeros</b><p>Al cerrar cada trabajo grupal pediré una valoración breve: si las decisiones se construyeron en grupo, si se sintieron escuchados y si la sesión estuvo bien facilitada.</p></div>
+<div><b>Repetición de los instrumentos</b><p>En junio de 2027 volveré a responder los tres cuestionarios y compararé los resultados con los actuales.</p></div>
+</div>
+<div class="exp">
+<div>
+<h3>Qué espero que cambie</h3>
+<p style="margin:0;color:var(--mute)">Un aumento de los estilos con menor puntuación, sin pérdida de las fortalezas actuales. La línea discontinua marca el nivel de los estilos dominantes en cada instrumento, como referencia.</p>
+</div>
+<div id="exp"></div>
+</div>
+<p class="coh">Las fortalezas F1 y F3 sostienen la viabilidad de las acciones, porque aportan estructura y registro. F5 y F6 son el punto de partida para corregir D1 y D3: el plan no pretende abandonar la persuasión ni la preparación de consensos, sino integrarlas en un repertorio más amplio, ajustado a cada situación.</p>
+</div></section>
+
+<style>
+.refs{margin:0;padding:0;list-style:none;max-width:80ch}
+.refs li{padding:10px 0 10px 2em;text-indent:-2em;border-top:1px solid var(--line);font-size:16px}
+.refs a{color:var(--pru);overflow-wrap:anywhere}
+footer{font-size:14px;color:var(--mute);padding:28px max(5vw,16px);text-align:center;border-top:1px solid var(--line)}
+</style>
+<section id="referencias" class="band alt"><div class="in">
+<h2>Referencias</h2>
+<ul class="refs">
+<li>Belbin, R. M. (2010). <i>Team roles at work</i> (2nd ed.). Butterworth-Heinemann.</li>
+<li>García-Rincón, C. (2020). <i>Lideragrama. La brújula del liderazgo</i>. Amazon Publishing.</li>
+<li>Hersey, P., y Blanchard, K. H. (1988). <i>Management of organizational behavior: Utilizing human resources</i> (5th ed.). Prentice Hall.</li>
+<li>Murphy, M. (2015, 6 de agosto). Which of these 4 communication styles are you? <i>Forbes</i>. <a href="https://www.forbes.com/sites/markmurphy/2015/08/06/which-of-these-4-communication-styles-are-you/">https://www.forbes.com/sites/markmurphy/2015/08/06/which-of-these-4-communication-styles-are-you/</a></li>
+<li>Rosenberg, M. B. (2015). <i>Nonviolent communication: A language of life</i> (3rd ed.). PuddleDancer Press.</li>
+</ul>
+</div></section>
+<footer>Manuel Jesús Jiménez Mardones · Plan de Mejora Individual · Liderazgo y Recursos Humanos · Universidad de Barcelona, 2026</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const INS=[
+{name:"Belbin",max:70,scale:"Roles de equipo de Belbin: 70 puntos repartidos entre nueve roles. Implementador es el único rol en la franja alta.",
+ d:[["Implementador",14],["Cerebro",9],["Impulsor",9],["Coordinador",8],["Especialista",8],["Monitor evaluador",6],["Cohesionador",6],["Finalizador",5],["Investigador de recursos",5]],
+ read:["<b>Implementador (14)</b> es mi rol más marcado: convierto las ideas en planes concretos y viables.","Cerebro e Impulsor (9 cada uno) aportan generación de ideas e impulso a la acción.","Investigador de recursos y Finalizador (5) son los menos presentes. El Finalizador no se trata como debilidad, sino como un rol que conviene cubrir con otros miembros del equipo."]},
+{name:"Lideragrama",max:25,scale:"Lideragrama de García-Rincón: de 5 a 25 puntos por estilo.",
+ d:[["Servicio",21],["Espíritu",21],["Orientación",18],["Novedad",17]],
+ read:["<b>Servicio y Espíritu (21)</b>: entiendo la dirección como servicio a la comunidad educativa y como transmisión de una cultura compartida.","El perfil es equilibrado: solo cuatro puntos separan el estilo más alto del más bajo.","Novedad (17) es el estilo menos presente, lo que se relaciona con el área de mejora D3."]},
+{name:"Estilos de comunicación",max:84,scale:"Estilos de comunicación de Murphy: máximo 84 puntos por estilo.",
+ d:[["Normativo",53],["Analítico",53],["Funcional",42],["Intuitivo",35]],
+ read:["<b>Normativo y Analítico (53)</b>: priorizo el orden, la acción, las reglas y la fundamentación de las ideas.","Funcional (42), centrado en las personas y las relaciones, queda por debajo de los dominantes y se vincula con D2.","Intuitivo (35), la visión global y los procesos, es el estilo menos utilizado."]}];
+function showIns(k){
+ const x=INS[k];const mx=Math.max(...x.d.map(r=>r[1])),mn=Math.min(...x.d.map(r=>r[1]));
+ $('bars').innerHTML=x.d.map(r=>'<div class="r'+(r[1]===mx?' hi':r[1]===mn?' lo':'')+'"><span>'+esc(r[0])+'</span><div class="t"><i style="width:0%" data-w="'+Math.round(r[1]/x.max*100)+'"></i></div><span>'+r[1]+'</span></div>').join('');
+ requestAnimationFrame(()=>document.querySelectorAll('#bars i').forEach(i=>i.style.width=i.dataset.w+'%'));
+ $('scale').textContent=x.scale;$('read').innerHTML='<h3>'+esc(x.name)+'</h3>'+x.read.map(p=>'<p>'+p+'</p>').join('');
+ document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',+t.dataset.i===k));
+}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>showIns(+t.dataset.i)));
+showIns(0);
+
+const M=["Dic","Ene","Feb","Mar","Abr","May","Jun"];
+const MF=["diciembre","enero","febrero","marzo","abril","mayo","junio"];
+const PLAN=[
+{c:"F1",a:"Proponer una tabla y un acta compartida en cada reunión del grupo de trabajo.",s:0,e:6,i:"Acta con responsables y plazos en todas las reuniones.",p:"Desde diciembre"},
+{c:"F2",a:"Abrir cada trabajo grupal acordando con el grupo su propósito y los criterios de calidad.",s:0,e:6,i:"Propósito escrito al inicio de cada trabajo.",p:"Desde diciembre"},
+{c:"D1.1",a:"Diagnosticar la disposición del grupo al inicio de cada trabajo y anotar qué estilo elijo y por qué.",s:1,e:6,i:"Registro del diagnóstico en cada trabajo grupal.",p:"Desde enero"},
+{c:"D1.2",a:"En cada propuesta, preguntar antes de proponer y llevar al grupo al menos dos alternativas.",s:1,e:6,i:"Número de propuestas presentadas con alternativas.",p:"Desde enero"},
+{c:"D2.1",a:"Leer sobre escucha activa y comunicación no violenta.",s:0,e:2,i:"Lectura completada y notas de aplicación.",p:"Diciembre a febrero"},
+{c:"D3.1",a:"Estudiar dos técnicas de facilitación y preparar una guía breve de uso.",s:1,e:2,i:"Guía de dos técnicas preparada.",p:"Enero a febrero"},
+{c:"F4",a:"Incorporar en las reuniones un espacio breve de ideas sin valoración inmediata.",s:3,e:6,i:"Espacio realizado en la mayoría de reuniones.",p:"Marzo a junio"},
+{c:"F6",a:"Analizar en las prácticas los estilos del equipo directivo según la situación.",s:3,e:5,i:"Análisis incorporado a la memoria de prácticas.",p:"Marzo a mayo"},
+{c:"D1.3",a:"Pedir a un compañero de grupo una valoración mensual sobre si las decisiones llegan ya tomadas.",s:3,e:6,i:"Tres valoraciones recogidas y comentadas.",p:"Marzo a junio"},
+{c:"D2.2",a:"Aplicar la secuencia reconocer, validar y preguntar en las conversaciones con carga emocional.",s:3,e:6,i:"Registro de al menos tres situaciones y su resultado.",p:"Marzo a junio"},
+{c:"D3.2",a:"Facilitar una sesión de un trabajo grupal con una de las técnicas aprendidas y evaluarla con el grupo.",s:3,e:4,i:"Sesión realizada y valoración del grupo recogida.",p:"Marzo a abril"}];
+
+const ITEMS=[
+{c:"F1",k:"f",t:"Concreción, ejecución y estructura",d:"Convierto las ideas en planes viables y organizo las reuniones con una tabla previa.",ev:"Implementador, 14 (franja alta). Vertiente positiva del estilo Normativo. Cuatro años coordinando el departamento.",ac:[["F1","Mantener la tabla en cada reunión y añadir un acta breve con acuerdos, responsables, plazos y seguimiento."]]},
+{c:"F2",k:"f",t:"Liderazgo orientado al servicio y al sentido",d:"Entiendo la dirección como servicio a la comunidad educativa y como transmisión de una cultura compartida.",ev:"Servicio y Espíritu, 21 cada uno en el Lideragrama.",ac:[["F2","Iniciar cada propuesta explicitando su propósito y su relación con el proyecto educativo o con el objetivo compartido del grupo."]]},
+{c:"F3",k:"f",t:"Rigor analítico y argumentativo",d:"Sintetizo ideas, distingo lo esencial de lo accesorio y fundamento las decisiones.",ev:"Estilo Analítico, 53.",ac:[["F3","Fundamentar las propuestas con datos y compartir con el equipo el análisis completo, no solo las conclusiones."]]},
+{c:"F4",k:"f",t:"Generación de ideas e impulso a la acción",d:"Aporto ideas nuevas y empujo al grupo a pasar de la discusión a la acción.",ev:"Cerebro e Impulsor, 9 cada uno (franja media).",ac:[["F4","Reservar en las reuniones un espacio breve para ideas nuevas del equipo, sin valorarlas en ese momento."]]},
+{c:"F5",k:"f",t:"Concepción dialógica y construcción previa de consensos",d:"La mejora surge de la perspectiva conjunta del equipo, y preparo los acuerdos con conversaciones individuales en las que recojo percepciones.",ev:"Práctica como coordinador. Autopercepción contrastada con los instrumentos.",ac:[["F5","Mantener las conversaciones individuales previas como espacio de escucha personal."]]},
+{c:"F6",k:"f",t:"Comprensión situacional del liderazgo",d:"Entiendo que el estilo de dirección debe adaptarse a las personas y a las situaciones.",ev:"Modelo de liderazgo situacional trabajado en la asignatura. Perfil equilibrado del Lideragrama.",ac:[["F6","Observar y analizar qué estilos de liderazgo emplean los equipos directivos según la situación y la disposición de los equipos."]]},
+{c:"D1",k:"d",t:"Gestión de la resistencia mediante la persuasión",d:"Tiendo a gestionar la resistencia al cambio mediante el estilo persuasivo, sin diagnosticar siempre si la disposición del equipo requería un estilo más participativo. Mis conversaciones previas facilitan el consenso, pero se acercan a la lógica de convencer, que sitúa la propuesta en mí y no en el grupo.",ca:["D1.C1. Una mirada de experto, propia del rol de coordinador disciplinar, desde la que llego al diálogo con una solución ya pensada.","D1.C2. La experiencia de resistencia al cambio en el equipo, que me lleva a anticiparla con estrategias de persuasión en lugar de convertirla en objeto de diálogo."],ev:"Estilos Normativo y Analítico, 53 cada uno.",ac:[["D1.1","Antes de cada proceso de cambio, diagnosticar la disposición del equipo según el modelo de Hersey y Blanchard y elegir conscientemente entre dirigir, persuadir, participar o delegar."],["D1.2","Reorientar las conversaciones previas: preguntar y escuchar antes de proponer, y llevar a la reunión varias alternativas en lugar de una propuesta cerrada."],["D1.3","Pedir a un compañero de confianza que me indique cuándo percibe que una decisión llega ya tomada al grupo."]]},
+{c:"D2",k:"d",t:"Escucha orientada al análisis más que al acompañamiento emocional",d:"Soy empático y percibo el estado de los demás, pero tiendo a racionalizar el problema para construir acuerdos y me siento poco seguro al abordar la dimensión emocional de las personas.",ca:["D2.C1. Un estilo comunicativo formado en el análisis y la argumentación.","D2.C2. La falta de herramientas para acompañar situaciones con carga afectiva."],ev:"Estilo Funcional, 42, por debajo de los dominantes.",ac:[["D2.1","Formarme en escucha activa y comunicación no violenta."],["D2.2","Aplicar en las conversaciones con carga emocional una secuencia concreta: reconocer la emoción, validarla y preguntar, y solo después pasar a la solución."]]},
+{c:"D3",k:"d",t:"Metodologías para facilitar procesos de mejora participativos",d:"Mi enfoque es dialógico y democrático, pero necesito herramientas concretas de facilitación para que la construcción compartida se traduzca en cambios efectivos en el centro.",ca:["D3.C1. Tengo claro el fin, construir la mejora entre todos, pero no el procedimiento para conducir ese proceso.","D3.C2. Mi experiencia de liderazgo se ha desarrollado a escala de departamento, donde el diálogo informal funcionaba, sin métodos sistemáticos aplicables a escala de centro."],ev:"Novedad, 17, Intuitivo, 35, e Investigador de recursos, 5.",ac:[["D3.1","Aprender técnicas de facilitación de grupos, como el World Café, los seis sombreros para pensar de De Bono o los círculos de mejora."],["D3.2","Aplicar una de esas técnicas en un trabajo grupal del máster y evaluar su funcionamiento con el grupo."]]}];
+const chip=x=>'<button class="chip '+x.k+'" aria-pressed="false" data-c="'+x.c+'"><b>'+x.c+'</b><span>'+esc(x.t)+'</span></button>';
+$('chipsF').innerHTML=ITEMS.filter(x=>x.k==='f').map(chip).join('');
+$('chipsD').innerHTML=ITEMS.filter(x=>x.k==='d').map(chip).join('');
+function showItem(c){
+ const x=ITEMS.find(i=>i.c===c);
+ document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
+ const acts=x.ac.map(a=>{const p=PLAN.find(q=>q.c===a[0]);return '<li><b>'+esc(a[0])+'</b>'+esc(a[1])+(p?'<span class="when">En el plan: '+esc(p.p.toLowerCase())+'. Indicador: '+esc(p.i)+'</span>':'<span class="when">Acción de mantenimiento continuo.</span>')+'</li>'}).join('');
+ $('panel').className='panel '+x.k;
+ $('panel').innerHTML='<p class="code">'+esc(x.c)+'</p><h3>'+esc(x.t)+'</h3><p>'+esc(x.d)+'</p>'+(x.ca?'<h4>Causas</h4>'+x.ca.map(t=>'<p>'+esc(t)+'</p>').join(''):'')+'<h4>Evidencia</h4><p>'+esc(x.ev)+'</p><h4>'+(x.k==='f'?'Acción para mantenerla y multiplicarla':'Acciones para corregirla')+'</h4><ul class="acts">'+acts+'</ul>';
+}
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{showItem(b.dataset.c);if(innerWidth<860)$('panel').scrollIntoView({behavior:'smooth',block:'start'})}));
+showItem('D1');
+
+const SIT=[
+{n:"Persuadir",e:"E2",r:"Mucha tarea, mucha relación",t:"Explica las decisiones y busca la adhesión del equipo. Adecuado cuando el grupo tiene voluntad pero aún poca capacidad.",m:true},
+{n:"Participar",e:"E3",r:"Poca tarea, mucha relación",t:"Comparte la toma de decisiones y facilita el proceso. Adecuado cuando el grupo tiene capacidad pero dudas o resistencias. Es el estilo que quiero incorporar ante la resistencia al cambio."},
+{n:"Dirigir",e:"E1",r:"Mucha tarea, poca relación",t:"Da instrucciones concretas y supervisa de cerca. Adecuado cuando el grupo tiene poca capacidad y poca seguridad ante la tarea."},
+{n:"Delegar",e:"E4",r:"Poca tarea, poca relación",t:"Transfiere la responsabilidad y la decisión al equipo. Adecuado cuando el grupo tiene capacidad y compromiso."}];
+$('quad').innerHTML=SIT.map((s,i)=>'<button class="q'+(s.m?' mine':'')+'" aria-pressed="false" data-i="'+i+'"><b>'+esc(s.n)+'</b><span>'+esc(s.e)+'. '+esc(s.r)+'</span></button>').join('');
+function showSit(i){const s=SIT[i];document.querySelectorAll('.q').forEach(q=>q.setAttribute('aria-pressed',+q.dataset.i===i));
+ $('sitTxt').innerHTML=(s.m?'<span class="tag">Mi estilo habitual ante la resistencia</span>':'')+'<h3>'+esc(s.n)+' ('+esc(s.e)+')</h3><p>'+esc(s.t)+'</p><p style="color:var(--mute);font-size:15px">Acción D1.1: diagnosticar la disposición del grupo al inicio de cada trabajo y registrar qué estilo elijo y por qué.</p>'}
+document.querySelectorAll('.q').forEach(q=>q.addEventListener('click',()=>showSit(+q.dataset.i)));showSit(0);
+
+$('months').innerHTML=M.map((m,i)=>'<button class="mo" aria-pressed="false" data-m="'+i+'" aria-label="'+MF[i]+'">'+m+'</button>').join('');
+$('gantt').innerHTML=PLAN.map((p,i)=>'<div class="gr" data-s="'+p.s+'" data-e="'+p.e+'"><div class="txt"><b>'+esc(p.c)+'</b>'+esc(p.a)+'<small>'+esc(p.p)+'. Indicador: '+esc(p.i)+'</small></div><div class="track" aria-hidden="true"><i class="'+(p.c[0]==='D'?'d':'')+'" style="grid-column:'+(p.s+1)+' / '+(p.e+2)+'"></i></div></div>').join('');
+function showMonth(m){document.querySelectorAll('.mo').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===m));let n=0;
+ document.querySelectorAll('.gr').forEach(r=>{const on=m<0||(m>=+r.dataset.s&&m<=+r.dataset.e);r.classList.toggle('off',!on);if(on)n++});
+ $('count').textContent=m<0?'Todas las acciones del plan':n+' acciones activas en '+MF[m]+(m<=2?', dentro del corto plazo.':', dentro del medio plazo.')}
+document.querySelectorAll('.mo').forEach(b=>b.addEventListener('click',()=>{const m=+b.dataset.m;showMonth(b.getAttribute('aria-pressed')==='true'?-1:m)}));
+showMonth(-1);
+
+const EXP=[["Funcional (Murphy)",42,84,53],["Intuitivo (Murphy)",35,84,53],["Novedad (Lideragrama)",17,25,21]];
+$('exp').innerHTML=EXP.map(e=>'<div class="r"><span>'+esc(e[0])+'</span><div class="t"><i style="width:'+Math.round(e[1]/e[2]*100)+'%"></i><em style="left:'+Math.round(e[3]/e[2]*100)+'%"></em></div><span>'+e[1]+' / '+e[2]+'</span></div>').join('');
+
+const svg=$('heroSvg');
+function drawHero(){
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+ const probe=document.createElement('span');probe.style.display='none';document.body.appendChild(probe);
+ const col=v=>{probe.style.color='var(--'+v+')';return getComputedStyle(probe).color};
+ const ink=col('ink'),pru=col('pru'),car=col('car'),mute=col('mute'),plane=col('plane'),bg=col('bg');probe.remove();
+ const css={getPropertyValue:()=>bg};
+ const sm=W<460,fs=sm?12:14,x0=sm?54:78,x1=W-(sm?54:78),cy=H*0.46,ys=[H*0.18,cy,H*0.74];
+ const D=[["D1","Persuadir","Participar"],["D2","Analizar","Acompañar"],["D3","Dialogar","Facilitar"]];
+ let s='<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="'+car+'"/></marker></defs>';
+ const fy=H*0.93;s+='<line x1="'+(x0-20)+'" y1="'+fy+'" x2="'+(x1+20)+'" y2="'+fy+'" stroke="'+pru+'" stroke-width="2"/>';
+ for(let k=0;k<6;k++){const fx=x0+(x1-x0)*k/5;s+='<circle cx="'+fx+'" cy="'+fy+'" r="'+(sm?12:15)+'" fill="'+plane+'" stroke="'+pru+'" stroke-width="1.5"/><text x="'+fx+'" y="'+(fy+4)+'" text-anchor="middle" font-size="'+(sm?10:12)+'" font-weight="600" fill="'+pru+'" font-family="Hanken Grotesk,sans-serif">F'+(k+1)+'</text>'}
+ D.forEach((d,i)=>{const y=ys[i],mx=(x0+x1)/2;
+  s+='<path d="M'+(x0+34)+','+cy+' C'+(x0+110)+','+cy+' '+(mx-60)+','+y+' '+mx+','+y+' S'+(x1-110)+','+cy+' '+(x1-40)+','+cy+'" fill="none" stroke="'+car+'" stroke-width="2.2" marker-end="url(#ah)" opacity=".9"/>';
+  s+='<rect x="'+(mx-(sm?26:30))+'" y="'+(y-14)+'" width="'+(sm?52:60)+'" height="28" rx="14" fill="'+css.getPropertyValue('--bg')+'" stroke="'+car+'" stroke-width="1.5"/><text x="'+mx+'" y="'+(y+5)+'" text-anchor="middle" font-size="'+(fs+1)+'" font-weight="600" fill="'+car+'" font-family="Hanken Grotesk,sans-serif">'+d[0]+'</text>';
+  if(!sm){s+='<text x="'+(mx-44)+'" y="'+(y+(i===0?-22:30))+'" text-anchor="end" font-size="13" fill="'+mute+'" font-family="Hanken Grotesk,sans-serif">'+d[1]+'</text><text x="'+(mx+44)+'" y="'+(y+(i===0?-22:30))+'" font-size="13" fill="'+ink+'" font-family="Hanken Grotesk,sans-serif">'+d[2]+'</text>'}});
+ s+='<circle cx="'+x0+'" cy="'+cy+'" r="'+(sm?26:34)+'" fill="'+plane+'" stroke="'+ink+'" stroke-width="1.5"/><text x="'+x0+'" y="'+(cy+5)+'" text-anchor="middle" font-size="'+(sm?13:16)+'" font-weight="600" fill="'+ink+'" font-family="Literata,serif">Yo</text>';
+ s+='<circle cx="'+x1+'" cy="'+cy+'" r="'+(sm?30:40)+'" fill="'+ink+'"/><text x="'+x1+'" y="'+(cy+5)+'" text-anchor="middle" font-size="'+(sm?12:15)+'" font-weight="600" fill="'+css.getPropertyValue('--bg')+'" font-family="Literata,serif">Grupo</text>';
+ s+='<text x="'+x0+'" y="'+(cy+(sm?44:56))+'" text-anchor="middle" font-size="'+fs+'" fill="'+mute+'" font-family="Hanken Grotesk,sans-serif">Consenso</text><text x="'+x0+'" y="'+(cy+(sm?58:72))+'" text-anchor="middle" font-size="'+fs+'" fill="'+mute+'" font-family="Hanken Grotesk,sans-serif">preparado</text>';
+ s+='<text x="'+x1+'" y="'+(cy+(sm?50:64))+'" text-anchor="middle" font-size="'+fs+'" fill="'+mute+'" font-family="Hanken Grotesk,sans-serif">Consenso</text><text x="'+x1+'" y="'+(cy+(sm?64:80))+'" text-anchor="middle" font-size="'+fs+'" fill="'+mute+'" font-family="Hanken Grotesk,sans-serif">construido</text>';
+ s+='<text x="'+((x0+x1)/2)+'" y="'+(fy-24)+'" text-anchor="middle" font-size="'+(sm?11:13)+'" fill="'+pru+'" font-family="Hanken Grotesk,sans-serif">Seis fortalezas sostienen el recorrido</text>';
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.innerHTML=s;
+}
+const heroRO=new ResizeObserver(drawHero);heroRO.observe(svg);
+const themeMO=new MutationObserver(drawHero);themeMO.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',drawHero);
+}
+</script>
+</body>
+</html>
